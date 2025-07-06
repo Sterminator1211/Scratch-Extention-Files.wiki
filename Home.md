@@ -7,3 +7,5 @@
 * Sound Effects
 * Equations Alpha
 * Remote Hats
+* Kitchen Utilities
+* SCU-3.1.21.2

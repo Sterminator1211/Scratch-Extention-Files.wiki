@@ -13,5 +13,7 @@
 **My extensions can work with these Scratch Like Platforms**
 
 1. Scratch (If u can get extensions on it)
-2. Penguinmod
+2. PenguinMod
+3. DinosaurMod
+4. Snail-IDE
 3. Others (I have not done very much work to explore the alternitives)

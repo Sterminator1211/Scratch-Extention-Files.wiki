@@ -9,3 +9,9 @@
 * Remote Hats
 * Kitchen Utilities
 * SCU-3.1.21.2
+
+**My extensions can work with these Scratch Like Platforms**
+
+1. Scratch (If u can get extensions on it)
+2. Penguinmod
+3. Others (I have not done very much work to explore the alternitives)
